@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"WebSocket -> TCP relay for Cloudflare Tunnel edge (bypasses VM egress ALPN-h2 block)","main":"server.js","name":"rzgans-tunnel-relay","scripts":{"start":"node server.js"},"version":"1.0.0"}
